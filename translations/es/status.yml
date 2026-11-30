@@ -61,6 +61,7 @@ print_page: Imprimir estadísticas de progreso
 # Etiquetas del informe de progreso por objetivo (progrestatus-objetivos)
 view_goal: Ver objetivo
 goals_report: Informe de objetivos
+goals_report_desc: El progreso de los objetivos presenta el nivel de avance de cada uno de los 17 Objetivos de Desarrollo Sostenible. Al hacer clic en la imagen de cada objetivo, se pueden ver los datos de progreso de sus metas e indicadores.
 indicators_report: Informe de indicadores
 targets_report: Informe de metas
 detail_by_goal: Detalle por objetivo

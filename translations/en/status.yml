@@ -62,6 +62,7 @@ print_page: Print progress statistics
 # Labels for the per-goal progress report (progrestatus-objetivos)
 view_goal: View goal
 goals_report: Goals reporting status
+goals_report_desc: Goal progress shows the level of progress of each of the 17 Sustainable Development Goals. Click on the image of a goal to see the progress data for its targets and indicators.
 indicators_report: Indicators reporting status
 targets_report: Targets reporting status
 detail_by_goal: Detail by goal

@@ -60,6 +60,7 @@ print_page: Aurrerapen estatistikak inprimatu
 # Helburuaren araberako aurrerapen txostenaren etiketak (progrestatus-objetivos)
 view_goal: Helburua ikusi
 goals_report: Helburuen jarraipen txostena
+goals_report_desc: Helburuen aurrerapena Garapen Jasangarrirako 17 helburuetako bakoitzaren aurrerapen maila aurkezten du. Helburu bakoitzaren irudian klik eginda, helburuko xede eta adierazleen aurrerapen datuak ikus daitezke.
 indicators_report: Adierazleen jarraipen txostena
 targets_report: Jomugen jarraipen txostena
 detail_by_goal: Helburuen araberako xehetasuna
