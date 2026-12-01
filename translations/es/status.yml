@@ -63,5 +63,7 @@ view_goal: Ver objetivo
 goals_report: Informe de objetivos
 goals_report_desc: El progreso de los objetivos presenta el nivel de avance de cada uno de los 17 Objetivos de Desarrollo Sostenible. Al hacer clic en la imagen de cada objetivo, se pueden ver los datos de progreso de sus metas e indicadores.
 indicators_report: Informe de indicadores
+indicators_report_desc: El progreso de los indicadores ofrece el número de indicadores de la Agenda 2030 que se encuentran en cada situación de progreso, con el detalle por objetivo.
 targets_report: Informe de metas
+targets_report_desc: El progreso de las metas muestra el número de metas, de las 169 de la Agenda 2030, que se encuentran en cada situación de progreso, con el detalle por objetivo.
 detail_by_goal: Detalle por objetivo

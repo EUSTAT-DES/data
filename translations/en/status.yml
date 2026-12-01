@@ -64,5 +64,7 @@ view_goal: View goal
 goals_report: Goals reporting status
 goals_report_desc: Goal progress shows the level of progress of each of the 17 Sustainable Development Goals. Click on the image of a goal to see the progress data for its targets and indicators.
 indicators_report: Indicators reporting status
+indicators_report_desc: Indicator progress shows the number of indicators in the 2030 Agenda that are in each progress status, with the detail by goal.
 targets_report: Targets reporting status
+targets_report_desc: Target progress shows the number of targets, out of the 169 in the 2030 Agenda, that are in each progress status, with the detail by goal.
 detail_by_goal: Detail by goal
